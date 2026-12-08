@@ -34,9 +34,35 @@ A common real-world example is Netflix's recommendation engine, which analyzes u
 
 
 
+How Ai Learn ? 
+
+DATA -> patterns -> ML models
+its all  about training data. 
+
+y = f(x)
+
+AI is a System that typically require human intelligence. 
+
+///////////////////////////////////////////////////////////
 
 
  
+
+What is a Neural network : 
+
+AI  - artificial intelligence
+|
+ML - Machine Learning
+|
+DL - Deep learning
+
+
+
+A neural network is a Machine learning model inspired by how neurons work in the human brain.
+it consists of layers of connected nodes - an input layer , one or more hidden layers , and an Output layer
+that process data and learn patterns through training . they are widely used in image recognition , voice assistants  and tools like ChatGpt.
+
+////////////////////////////////////////////////////////////////////////////////////
 
 
 
